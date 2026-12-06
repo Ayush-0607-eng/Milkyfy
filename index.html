@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MILKYFY — Shake the boring.</title>
+<meta name="description" content="Seriously thick. Unreasonably good. Milkshakes for people who don't do boring." />
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="gl"></canvas>
+<header class="nav">
+  <a class="logo" href="#" data-go="0">MILKYFY</a>
+  <nav>
+    <a href="#" data-go="200">Secret</a>
+    <a href="#" data-go="365">Flavours</a>
+    <a href="#" data-go="785">Chill</a>
+    <a href="#" data-go="910">Cow</a>
+    <a href="#" data-go="1088">Get one</a>
+  </nav>
+</header>
+<div id="dots"></div>
+
+<section class="copy l" id="hero">
+  <h1 id="title">MILKYFY</h1>
+  <h2 class="mid">SHAKE THE BORING.</h2>
+  <p class="sub">Life's too short for boring sips.</p>
+  <button class="btn" data-go="200">MEET YOUR SHAKE</button>
+  <span class="sticker s1">EXTRA THICK!</span>
+  <span class="sticker s2">100% GOOD MOOD</span>
+  <span class="sticker s3">SIP HAPPENS</span>
+  <span class="sticker s4">MAIN CHARACTER ENERGY</span>
+  <div class="scroll"><i></i>SCROLL</div>
+</section>
+
+<section class="copy r" data-in="120" data-out="290">
+  <p class="tag">THE SECRET</p>
+  <h2>WHAT'S THE SECRET?</h2>
+  <h3>GOOD STUFF. NO BORING STUFF.</h3>
+  <p class="sub">Real ingredients. Ridiculous flavour.</p>
+</section>
+
+<div id="flavours"></div>
+
+<section class="copy l" data-in="725" data-out="845">
+  <p class="tag">CHILL MODE</p>
+  <h2>ICE COLD.</h2>
+  <h3>MOOD CONTROLLED.</h3>
+  <p class="sub">One chilled sip away from a better day.</p>
+</section>
+
+<section class="copy l top" data-in="865" data-out="955">
+  <h2>OH, YOU'RE STILL HERE?</h2>
+  <h3>GOOD. WE LIKE YOUR TASTE.</h3>
+  <p class="sub">Life's better when you don't take your milkshake seriously.</p>
+  <button class="btn" id="playBtn">CATCH THE STRAWBERRIES</button>
+</section>
+
+<section class="copy l top" data-in="965" data-out="1040">
+  <p class="tag">OUR LITTLE WORLD</p>
+  <h2>WE DON'T DO BASIC.</h2>
+  <h3>WE DO BIG SIPS. BIG MOODS. BIG ENERGY.</h3>
+  <p class="sub">Made for the late-night cravings, the sunny-day plans, the post-class treats and every random little moment that deserves a little extra happiness.</p>
+  <span class="sticker s5">STAY CHILL. SIP LOUD.</span>
+  <span class="sticker s6">NOT YOUR BASIC SHAKE</span>
+</section>
+
+<section class="copy c finale" data-in="1050">
+  <div>
+    <h2>YOUR NEXT FAVOURITE SIP IS WAITING.</h2>
+    <h3>SHAKE THE BORING.</h3>
+  </div>
+  <div class="foot">
+    <a class="btn" id="cta" href="#">LET'S GET MILKYFYED</a>
+    <div class="links" id="links"></div>
+    <small>© 2026 MILKYFY. All sips reserved. Created by Ayush Srivastava</small>
+  </div>
+</section>
+
+<button class="btn fab" id="fab">PLAY THE COW GAME</button>
+<div id="game"><h2>HELP THE COW CATCH THE STRAWBERRIES</h2><div class="hud"><span>SCORE <b id="score">0</b></span><span>LIVES <b id="lives">3</b></span><span>BEST <b id="best">0</b></span></div><canvas></canvas><div class="row"><button class="btn" id="gstart">START</button><button class="btn" id="gclose">CLOSE</button></div><small>Arrow keys, A / D or drag to move. Skip the rotten ones.</small></div>
+<div id="track"></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
